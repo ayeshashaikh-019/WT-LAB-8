@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JSON Parsing and Stringification</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f1f4f9;
+            margin: 0;
+            padding: 30px;
+            color: #222;
+        }
+
+        .student-info {
+            text-align: right;
+            font-weight: bold;
+            color: #ffffff;
+            background-color: #142b55;
+            padding: 15px 22px;
+            border-radius: 8px;
+            margin-bottom: 25px;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #142b55;
+        }
+
+        h2 {
+            color: #142b55;
+            border-bottom: 2px solid #dce3ef;
+            padding-bottom: 8px;
+            font-size: 20px;
+        }
+
+        .section {
+            background: #f7f9fc;
+            padding: 18px;
+            border-radius: 8px;
+            margin-top: 22px;
+        }
+
+        pre {
+            background: #172238;
+            color: #d8f3dc;
+            padding: 18px;
+            border-radius: 7px;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            font-size: 14px;
+        }
+
+        .product-info {
+            line-height: 1.9;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #142b55;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-size: 15px;
+            margin-top: 12px;
+        }
+
+        button:hover {
+            background-color: #274b83;
+        }
+
+        .updated {
+            border-left: 5px solid #219653;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="student-info">
+        Name: AYESHA SHAIKH<br>
+        Roll Number: 24BSSW022
+    </div>
+
+    <div class="container">
+
+        <h1>JSON Parsing & Stringification</h1>
+
+        <div class="section">
+            <h2>1. Original JavaScript Product Object</h2>
+            <div id="originalProduct" class="product-info"></div>
+        </div>
+
+        <div class="section">
+            <h2>2. JSON String using JSON.stringify()</h2>
+            <pre id="jsonOutput"></pre>
+        </div>
+
+        <div class="section">
+            <h2>3. Parsed Product using JSON.parse()</h2>
+            <div id="parsedProduct" class="product-info"></div>
+        </div>
+
+        <div class="section updated">
+            <h2>4. Updated Product Information</h2>
+            <div id="updatedProduct" class="product-info"></div>
+
+            <button onclick="updatePrice()">
+                Increase Price by Rs. 500
+            </button>
+        </div>
+
+        <footer>
+            Web Technology Lab 8 | XML and JSON Basics
+        </footer>
+
+    </div>
+
+    <script src="conversion.js"></script>
+
+</body>
+</html>

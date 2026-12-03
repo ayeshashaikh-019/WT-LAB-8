@@ -1,0 +1,37 @@
+[
+    {
+        "id": "E01",
+        "name": "AYESHA SHAIKH",
+        "department": "Computer Science",
+        "salary": 50000,
+        "experience": 2
+    },
+    {
+        "id": "E02",
+        "name": "ZARISH SHAIKH",
+        "department": "Human Resources",
+        "salary": 45000,
+        "experience": 3
+    },
+    {
+        "id": "E03",
+        "name": "SHAHMIR SHAIKH",
+        "department": "Information Technology",
+        "salary": 60000,
+        "experience": 4
+    },
+    {
+        "id": "E04",
+        "name": "SHIZA SHAIKH",
+        "department": "Finance",
+        "salary": 48000,
+        "experience": 1
+    },
+    {
+        "id": "E05",
+        "name": "SHAHZAIN SHAIKH",
+        "department": "Marketing",
+        "salary": 55000,
+        "experience": 5
+    }
+]

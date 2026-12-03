@@ -1,0 +1,246 @@
+/* General Page Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eef2f7;
+    margin: 0;
+    padding: 25px;
+    color: #222;
+}
+
+
+/* Student Information - Top Right Corner */
+
+.student-info {
+    background-color: #142b55;
+    color: white;
+    text-align: right;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.student-info p {
+    margin: 5px 0;
+}
+
+
+/* Main Container */
+
+.container {
+    max-width: 1100px;
+    margin: auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+/* Headings */
+
+h1 {
+    text-align: center;
+    color: #142b55;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+
+/* Summary Cards */
+
+.summary-cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.summary,
+.average-summary {
+    text-align: center;
+    padding: 18px;
+    border-radius: 8px;
+    color: white;
+}
+
+.summary {
+    background-color: #142b55;
+}
+
+.average-summary {
+    background-color: #246b52;
+}
+
+.summary h3,
+.average-summary h3 {
+    margin: 5px;
+    font-size: 17px;
+}
+
+.summary p,
+.average-summary p {
+    font-size: 30px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+
+/* Search Section */
+
+.search-section {
+    margin-bottom: 20px;
+}
+
+.search-section label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 10px;
+    color: #142b55;
+}
+
+.search-section input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #bbb;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.search-section input:focus {
+    outline: none;
+    border-color: #142b55;
+}
+
+
+/* Product Table */
+
+.table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+thead {
+    background-color: #142b55;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 14px;
+    text-align: center;
+}
+
+th {
+    font-size: 15px;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f6fa;
+}
+
+tbody tr:hover {
+    background-color: #e6edf8;
+}
+
+
+/* Highlight Zero Stock Products */
+
+.zero-stock {
+    background-color: #ffe0e0 !important;
+    color: #a00000;
+    font-weight: bold;
+}
+
+.out-of-stock {
+    background-color: #c62828;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+}
+
+
+/* No Products Message */
+
+.no-products {
+    display: none;
+    color: #c62828;
+    text-align: center;
+    font-weight: bold;
+    padding: 15px;
+}
+
+
+/* Showing Products */
+
+.showing-products {
+    color: #142b55;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+
+/* Note Section */
+
+.note {
+    background-color: #fff3cd;
+    padding: 12px;
+    margin-top: 20px;
+    border-left: 5px solid #e0a800;
+    border-radius: 5px;
+}
+
+
+/* Footer */
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 15px;
+    }
+
+    .summary-cards {
+        grid-template-columns: 1fr;
+    }
+
+    th, td {
+        padding: 10px;
+        font-size: 13px;
+    }
+
+    h1 {
+        font-size: 23px;
+    }
+
+}
